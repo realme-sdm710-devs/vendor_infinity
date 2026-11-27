@@ -400,7 +400,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
 
 # SystemUI
 PRODUCT_DEXPREOPT_SPEED_APPS += \
-    AppLocker \
+    AxSandbox \
     GameSpace \
     Settings \
     CarSystemUI \
